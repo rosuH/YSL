@@ -4,7 +4,7 @@
 
 [![Spider Data Collection](https://github.com/rosuH/YSL/actions/workflows/spider_action.yml/badge.svg)](https://github.com/rosuH/YSL/actions/workflows/spider_action.yml)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Code license: MITNC-1.0](https://img.shields.io/badge/Code-MITNC--1.0-red.svg)](LICENSE)
 
 YSL collects the public Yellowstone National Park sound library and turns it into a browsable, shareable listening atlas. The repository contains the downloaded audio/image archive, the crawler that keeps it updated, and a static web experience for exploring the sounds as field specimens.
 
@@ -68,6 +68,8 @@ GitHub has a size limit on uploaded files, so the full archive is also available
 ```
 
 ## Credit And Legal Notice
+
+YSL’s original code and documentation are available under [MITNC-1.0](LICENSE), which excludes Anthropic and related parties. Earlier versions retain their [MIT license](https://github.com/rosuH/YSL/blob/b29af7bec4d1ba273d69f9ef6a393e92c95ad926/LICENSE). The project license does not cover the archived recordings or images.
 
 This repository collects public sound libraries from [Yellowstone National Park](https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm).
 
@@ -141,6 +143,8 @@ pytest -v
 因为 GitHub 对上传文件大小有限制，完整归档也上传到了 [Web Archive](https://archive.org/details/YSL.7z)。当然，也可以直接 clone 本仓库。
 
 ### 版权与使用说明
+
+YSL 的原创代码与文档采用 [MITNC-1.0](LICENSE) 许可，排除 Anthropic 及其关联方。此前发布的版本仍适用[原 MIT 许可](https://github.com/rosuH/YSL/blob/b29af7bec4d1ba273d69f9ef6a393e92c95ad926/LICENSE)。项目许可不适用于归档的录音和图片。
 
 本仓库素材来自 [Yellowstone National Park](https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm) 的公开声音库。NPS 声音库页面说明这些音频在公园内录制、属于公共领域，可以无限制下载和使用；请在合适的位置注明 **National Park Service**。
 
